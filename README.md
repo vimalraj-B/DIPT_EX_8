@@ -73,10 +73,13 @@ plt.show()
 
 ### Original Image 
 <img width="212" height="225" alt="image" src="https://github.com/user-attachments/assets/e9dd442c-bfc1-4449-8167-bb1143f40853" />
+
 ### Global Thresholding
 <img width="238" height="230" alt="image" src="https://github.com/user-attachments/assets/fe62a0eb-e7f7-4a58-b07e-f318aca58fb1" />
+
 ### Adaptive Thresholding
 <img width="231" height="235" alt="image" src="https://github.com/user-attachments/assets/a237e4ea-5c44-44f3-9ced-32158ccacc92" />
+
 ### Otsu's Thresholding
 <img width="216" height="236" alt="image" src="https://github.com/user-attachments/assets/49098199-f8f2-4df4-b307-ef75995c77cf" />
 
